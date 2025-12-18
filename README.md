@@ -104,7 +104,7 @@
 ---
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Chuerk6&theme=radical&no-frame=true)
+![](https://github-profile-trophy.vercel.app/?username=Jesusfigueroa25&theme=radical&no-frame=true)
 
 ---
 
