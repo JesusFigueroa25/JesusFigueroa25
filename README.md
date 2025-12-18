@@ -96,20 +96,8 @@
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Jesusfigueroa25&theme=dark&hide_border=false)
-![](https://nirzak-streak-stats.vercel.app/?user=Jesusfigueroa25&theme=dark)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jesusfigueroa25&theme=dark&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Jesusfigueroa25&theme=radical&no-frame=true)
-
----
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
+
 
